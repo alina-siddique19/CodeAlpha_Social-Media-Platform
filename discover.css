@@ -1,0 +1,1085 @@
+/* =========================================
+   SOFTPINK DISCOVER PAGE 🎀
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    min-height: 100vh;
+
+    font-family: "Poppins", sans-serif;
+
+    color: #563b49;
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(255, 214, 229, 0.65),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(235, 221, 255, 0.55),
+            transparent 28%
+        ),
+        linear-gradient(
+            135deg,
+            #fff9fc 0%,
+            #fff5f8 50%,
+            #faf5ff 100%
+        );
+
+    overflow-x: hidden;
+}
+
+
+/* ===============================
+   MAIN NAVIGATION
+================================ */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #8f526d;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 16px;
+    border-radius: 25px;
+    transition: all 0.25s ease;
+}
+
+.main-nav a:hover {
+    background: #fff0f6;
+    color: #d85b8a;
+    transform: translateY(-1px);
+}
+
+.main-nav a.active {
+    background: #ffd9e8;
+    color: #c94f7d;
+    font-weight: 600;
+}
+
+/* BRAND */
+
+.brand {
+
+    text-decoration: none;
+
+    font-family:
+        "DM Serif Display",
+        serif;
+
+    font-size: 29px;
+
+    color: #d96f9b;
+
+    letter-spacing: 0.2px;
+
+    transition: 0.3s ease;
+}
+
+
+.brand:hover {
+
+    transform: scale(1.03);
+
+    color: #c85c89;
+}
+
+
+/* NAV LINKS */
+
+.discover-navbar nav {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+.discover-navbar nav a {
+
+    text-decoration: none;
+
+    color: #765867;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    padding: 9px 15px;
+
+    border-radius: 30px;
+
+    transition: all 0.3s ease;
+}
+
+
+.discover-navbar nav a:hover {
+
+    background: #fff0f6;
+
+    color: #d56896;
+
+    transform: translateY(-1px);
+}
+
+
+.discover-navbar nav a.active {
+
+    background:
+        linear-gradient(
+            135deg,
+            #f5bfd4,
+            #eab5dc
+        );
+
+    color: white;
+
+    box-shadow:
+        0 5px 15px rgba(214, 112, 154, 0.20);
+}
+
+
+/* =========================================
+   MAIN
+========================================= */
+
+.discover-page {
+
+    width: min(1120px, 90%);
+
+    margin: 0 auto;
+
+    padding-bottom: 70px;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.discover-hero {
+
+    text-align: center;
+
+    padding:
+        80px 20px
+        60px;
+
+    position: relative;
+}
+
+
+.hero-decoration {
+
+    width: 55px;
+
+    height: 55px;
+
+    margin:
+        0 auto
+        20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffdce9,
+            #eee0ff
+        );
+
+    color: #d77da2;
+
+    font-size: 25px;
+
+    box-shadow:
+        0 10px 30px rgba(213, 130, 164, 0.15);
+
+    animation: float 3s ease-in-out infinite;
+}
+
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+
+.small-heading {
+
+    color: #d57b9f;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+
+    margin-bottom: 14px;
+}
+
+
+.discover-hero h1 {
+
+    font-family:
+        "DM Serif Display",
+        serif;
+
+    font-size:
+        clamp(42px, 6vw, 68px);
+
+    line-height: 1.1;
+
+    color: #4f3542;
+
+    margin-bottom: 18px;
+}
+
+
+.discover-hero h1 span {
+
+    color: #d66f99;
+}
+
+
+.discover-hero > p:last-child {
+
+    max-width: 570px;
+
+    margin: 0 auto;
+
+    color: #8c7180;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   GIRLIES SECTION
+========================================= */
+
+.girlies-section {
+
+    padding:
+        35px 0
+        70px;
+}
+
+
+.section-heading {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    margin-bottom: 25px;
+
+    gap: 20px;
+}
+
+
+.section-heading p {
+
+    color: #d67b9e;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 7px;
+}
+
+
+.section-heading h2 {
+
+    font-family:
+        "DM Serif Display",
+        serif;
+
+    font-size: 32px;
+
+    color: #513744;
+}
+
+
+.section-heading > span {
+
+    color: #a48996;
+
+    font-size: 13px;
+
+    font-style: italic;
+}
+
+
+/* =========================================
+   SEARCH BAR
+========================================= */
+
+.discover-search {
+
+    width: 100%;
+
+    max-width: 700px;
+
+    height: 64px;
+
+    margin:
+        0 auto
+        45px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 7px 10px 7px 9px;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    border: 1.5px solid #f0cada;
+
+    border-radius: 35px;
+
+    box-shadow:
+        0 15px 40px rgba(202, 125, 157, 0.13);
+
+    transition:
+        all 0.3s ease;
+}
+
+
+.discover-search:hover {
+
+    border-color: #e8abc4;
+
+    box-shadow:
+        0 18px 45px rgba(202, 125, 157, 0.18);
+}
+
+
+.discover-search:focus-within {
+
+    border-color: #d978a2;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 20px 50px rgba(202, 125, 157, 0.20);
+}
+
+
+/* SEARCH ICON */
+
+.search-icon {
+
+    width: 48px;
+
+    height: 48px;
+
+    min-width: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffe0eb,
+            #f2e5ff
+        );
+
+    font-size: 20px;
+
+    box-shadow:
+        inset 0 1px 5px
+        rgba(255,255,255,0.9);
+
+    transition: 0.3s ease;
+}
+
+
+.discover-search:focus-within
+.search-icon {
+
+    transform:
+        scale(1.05)
+        rotate(-5deg);
+}
+
+
+/* INPUT */
+
+.discover-search input {
+
+    flex: 1;
+
+    height: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    padding:
+        0 18px;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 14px;
+
+    color: #593e4b;
+}
+
+
+.discover-search input::placeholder {
+
+    color: #b99eaa;
+}
+
+
+/* =========================================
+   USERS GRID
+========================================= */
+
+.users-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* =========================================
+   USER CARD
+========================================= */
+
+.user-card {
+
+    position: relative;
+
+    text-align: center;
+
+    padding:
+        35px 25px
+        28px;
+
+    background:
+        rgba(255, 255, 255, 0.88);
+
+    border:
+        1px solid
+        rgba(238, 195, 215, 0.75);
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 12px 35px
+        rgba(191, 128, 158, 0.10);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+
+    overflow: hidden;
+}
+
+
+.user-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 120px;
+
+    height: 120px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 214, 230, 0.45);
+
+    top: -55px;
+
+    right: -45px;
+}
+
+
+.user-card::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 90px;
+
+    height: 90px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(232, 218, 255, 0.35);
+
+    bottom: -45px;
+
+    left: -35px;
+}
+
+
+.user-card:hover {
+
+    transform:
+        translateY(-8px);
+
+    border-color:
+        #efb7cf;
+
+    box-shadow:
+        0 22px 50px
+        rgba(191, 128, 158, 0.18);
+}
+
+
+/* =========================================
+   AVATAR
+========================================= */
+
+.user-avatar {
+
+    width: 78px;
+
+    height: 78px;
+
+    margin:
+        0 auto
+        18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffd9e7,
+            #eadcff
+        );
+
+    border:
+        5px solid white;
+
+    box-shadow:
+        0 8px 25px
+        rgba(211, 125, 159, 0.18);
+
+    font-size: 30px;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* =========================================
+   USER NAME
+========================================= */
+
+.user-card h3 {
+
+    position: relative;
+
+    z-index: 2;
+
+    font-family:
+        "DM Serif Display",
+        serif;
+
+    font-size: 23px;
+
+    font-weight: 400;
+
+    color: #513744;
+
+    margin-bottom: 4px;
+}
+
+
+.user-username {
+
+    position: relative;
+
+    z-index: 2;
+
+    color: #d2799f;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    margin-bottom: 14px;
+}
+
+
+.user-bio {
+
+    position: relative;
+
+    z-index: 2;
+
+    min-height: 42px;
+
+    color: #927785;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    margin-bottom: 22px;
+}
+
+
+/* =========================================
+   FOLLOW BUTTON
+========================================= */
+
+.follow-user-btn {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    border: none;
+
+    border-radius: 25px;
+
+    padding:
+        12px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e993b4,
+            #d879a1
+        );
+
+    color: white;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 7px 18px
+        rgba(211, 117, 157, 0.20);
+
+    transition:
+        all 0.25s ease;
+}
+
+
+.follow-user-btn:hover {
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 10px 25px
+        rgba(211, 117, 157, 0.30);
+}
+
+
+.follow-user-btn:active {
+
+    transform:
+        scale(0.97);
+}
+
+
+/* FOLLOWING */
+
+.follow-user-btn.following {
+
+    background:
+        #fff;
+
+    color: #d6799f;
+
+    border:
+        1.5px solid #e5a2bd;
+
+    box-shadow: none;
+}
+
+
+.follow-user-btn.following:hover {
+
+    background: #fff2f7;
+}
+
+
+.follow-user-btn:disabled {
+
+    opacity: 0.6;
+
+    cursor: wait;
+}
+
+
+/* =========================================
+   LOADING
+========================================= */
+
+.loading {
+
+    grid-column: 1 / -1;
+
+    text-align: center;
+
+    padding: 50px;
+
+    color: #9c7d8b;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+
+    padding:
+        35px 20px;
+
+    text-align: center;
+
+    background:
+        rgba(255, 255, 255, 0.75);
+
+    border-top:
+        1px solid
+        rgba(232, 174, 199, 0.25);
+
+    color: #9a7b89;
+
+    font-size: 12px;
+
+    line-height: 2;
+}
+
+
+footer p:first-child {
+
+    color: #d27a9e;
+
+    font-weight: 500;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .users-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .discover-navbar {
+
+        padding:
+            16px 5%;
+
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .discover-navbar {
+
+        flex-direction: column;
+
+        gap: 14px;
+
+    }
+
+
+    .discover-navbar nav {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+
+    .discover-navbar nav a {
+
+        font-size: 12px;
+
+        padding:
+            7px 10px;
+
+    }
+
+
+    .discover-hero {
+
+        padding:
+            55px 10px
+            35px;
+
+    }
+
+
+    .discover-hero h1 {
+
+        font-size: 43px;
+
+    }
+
+
+    .section-heading {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+    }
+
+
+    .section-heading h2 {
+
+        font-size: 27px;
+
+    }
+
+
+    .discover-search {
+
+        height: 58px;
+
+        margin-bottom: 32px;
+
+    }
+
+
+    .search-icon {
+
+        width: 42px;
+
+        height: 42px;
+
+        min-width: 42px;
+
+    }
+
+
+    .discover-search input {
+
+        font-size: 13px;
+
+        padding:
+            0 10px;
+
+    }
+
+
+    .users-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .user-card {
+
+        padding:
+            30px 22px;
+
+    }
+
+}
+
+/* =========================================
+   DISCOVER NAVBAR - SAME AS HOME
+========================================= */
+
+.discover-navbar {
+    width: 100%;
+    height: 84px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+
+    background: #fff1b8;
+    border-bottom: 1px solid #f5dca0;
+
+    position: relative;
+    z-index: 100;
+}
+
+/* SoftPink Logo */
+
+.discover-navbar .brand {
+    text-decoration: none;
+
+    font-family: "DM Serif Display", serif;
+    font-size: 30px;
+    font-weight: 600;
+
+    color: #c95b82;
+
+    white-space: nowrap;
+}
+
+/* Navigation */
+
+.discover-navbar nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 8px;
+}
+
+/* Navigation Links */
+
+.discover-navbar nav a {
+    text-decoration: none;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+
+    color: #684457;
+
+    padding: 11px 18px;
+
+    border-radius: 25px;
+
+    transition: all 0.25s ease;
+}
+
+/* Hover */
+
+.discover-navbar nav a:hover {
+    background: #fff8dc;
+    color: #d15f89;
+    transform: translateY(-1px);
+}
+
+/* Active Discover */
+
+.discover-navbar nav a.active {
+    background: #e99ac1;
+    color: white;
+
+    box-shadow: 0 7px 18px rgba(210, 108, 153, 0.18);
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .discover-navbar {
+        height: auto;
+        min-height: 90px;
+
+        padding: 15px 5%;
+
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .discover-navbar nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .discover-navbar nav a {
+        font-size: 13px;
+        padding: 8px 13px;
+    }
+
+}

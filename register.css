@@ -1,0 +1,650 @@
+/* =========================================
+   SOFTPINK REGISTER PAGE 🎀
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    min-height: 100vh;
+
+    font-family: "Poppins", sans-serif;
+
+    background: #fff8f8;
+
+    color: #513b42;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================
+   MAIN LAYOUT
+   ========================================= */
+
+.register-page {
+    min-height: 100vh;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+}
+
+
+/* =========================================
+   LEFT INTRO
+   ========================================= */
+
+.register-intro {
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 60px;
+
+    background: #fff1b8;
+
+    overflow: hidden;
+}
+
+
+/* Decorative circles */
+
+.register-intro::before {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    border-radius: 50%;
+
+    background: #ffe0e8;
+
+    top: -140px;
+    left: -130px;
+
+    opacity: 0.8;
+}
+
+
+.register-intro::after {
+    content: "";
+
+    position: absolute;
+
+    width: 270px;
+    height: 270px;
+
+    border-radius: 50%;
+
+    background: #fff8f8;
+
+    bottom: -120px;
+    right: -90px;
+
+    opacity: 0.75;
+}
+
+
+.intro-content {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 510px;
+}
+
+
+.mini-title {
+    font-size: 12px;
+
+    letter-spacing: 4px;
+
+    color: #c76a82;
+
+    font-weight: 600;
+
+    margin-bottom: 17px;
+}
+
+
+.register-intro h1 {
+    font-family: "DM Serif Display", serif;
+
+    font-size: clamp(58px, 7vw, 95px);
+
+    line-height: 0.98;
+
+    color: #c85f7c;
+
+    margin-bottom: 25px;
+}
+
+
+.register-intro h1 span {
+    display: block;
+
+    color: #d7758d;
+}
+
+
+.intro-text {
+    max-width: 430px;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    color: #765d64;
+}
+
+
+/* =========================================
+   CUTE TAGS
+   ========================================= */
+
+.cute-tags {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 9px;
+
+    margin-top: 28px;
+}
+
+
+.cute-tags span {
+    padding: 9px 14px;
+
+    border-radius: 999px;
+
+    background: rgba(255, 255, 255, 0.72);
+
+    color: #b85f78;
+
+    font-size: 11px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================
+   RIGHT SIDE
+   ========================================= */
+
+.register-card-wrapper {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px;
+
+    background: #fff8f8;
+}
+
+
+/* =========================================
+   REGISTER CARD
+   ========================================= */
+
+.register-card {
+    width: min(450px, 100%);
+
+    padding: 38px 40px;
+
+    background: #ffffff;
+
+    border: 1px solid #f3dce2;
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 20px 60px rgba(193, 108, 132, 0.12);
+
+    text-align: center;
+}
+
+
+.register-icon {
+    width: 60px;
+    height: 60px;
+
+    margin: 0 auto 15px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #ffe4eb;
+
+    font-size: 26px;
+}
+
+
+.register-card h2 {
+    font-family: "DM Serif Display", serif;
+
+    font-size: 34px;
+
+    line-height: 1.2;
+
+    color: #bd5b77;
+
+    margin-bottom: 5px;
+}
+
+
+.register-subtitle {
+    color: #a48189;
+
+    font-size: 12px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   INPUT GROUP
+   ========================================= */
+
+.input-group {
+    text-align: left;
+
+    margin-bottom: 15px;
+}
+
+
+.input-group label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #654850;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+
+.input-group label span {
+    color: #b99ba3;
+
+    font-weight: 400;
+}
+
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+
+    border: 1px solid #efd4dc;
+
+    border-radius: 13px;
+
+    outline: none;
+
+    background: #fffafb;
+
+    color: #4f3940;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 12px;
+
+    transition: 0.25s ease;
+}
+
+
+.input-group input {
+    padding: 12px 15px;
+}
+
+
+.input-group textarea {
+    min-height: 70px;
+
+    resize: vertical;
+
+    padding: 12px 15px;
+}
+
+
+.input-group input::placeholder,
+.input-group textarea::placeholder {
+    color: #b99ba3;
+}
+
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #df8aa1;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 0 4px rgba(223, 138, 161, 0.12);
+}
+
+
+/* =========================================
+   REGISTER BUTTON
+   ========================================= */
+
+.register-btn {
+    width: 100%;
+
+    margin-top: 7px;
+
+    padding: 13px 20px;
+
+    border: none;
+
+    border-radius: 999px;
+
+    background: #df829c;
+
+    color: #ffffff;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+
+.register-btn:hover {
+    background: #d56d8a;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 9px 22px rgba(213, 109, 138, 0.25);
+}
+
+
+.register-btn:active {
+    transform: translateY(0);
+}
+
+
+.register-btn:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* =========================================
+   FORM MESSAGE
+   ========================================= */
+
+.form-message {
+    min-height: 20px;
+
+    margin-top: 12px;
+
+    font-size: 11px;
+
+    font-weight: 500;
+}
+
+
+.form-message.success {
+    color: #6b9b78;
+}
+
+
+.form-message.error {
+    color: #c75c6e;
+}
+
+
+/* =========================================
+   LOGIN SECTION
+   ========================================= */
+
+.login-section {
+    margin-top: 20px;
+
+    padding-top: 19px;
+
+    border-top: 1px solid #f3e2e6;
+
+    font-size: 11px;
+
+    color: #987a82;
+}
+
+
+.login-section a {
+    display: block;
+
+    margin-top: 6px;
+
+    color: #ce6682;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: 0.2s ease;
+}
+
+
+.login-section a:hover {
+    color: #ae4f6b;
+}
+
+
+/* =========================================
+   BACK HOME
+   ========================================= */
+
+.back-home {
+    display: inline-block;
+
+    margin-top: 18px;
+
+    color: #ae8a93;
+
+    font-size: 10px;
+
+    text-decoration: none;
+
+    transition: 0.2s ease;
+}
+
+
+.back-home:hover {
+    color: #ce6682;
+}
+
+
+/* =========================================
+   FLOATING HEARTS
+   ========================================= */
+
+.floating-heart {
+    position: fixed;
+
+    color: #eaa5b7;
+
+    font-size: 30px;
+
+    opacity: 0.35;
+
+    pointer-events: none;
+
+    z-index: 10;
+
+    animation: floatHeart 4s ease-in-out infinite;
+}
+
+
+.heart-one {
+    top: 12%;
+    left: 4%;
+}
+
+
+.heart-two {
+    bottom: 15%;
+    left: 48%;
+
+    animation-delay: 1s;
+}
+
+
+.heart-three {
+    top: 20%;
+    right: 4%;
+
+    animation-delay: 2s;
+}
+
+
+@keyframes floatHeart {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(5deg);
+    }
+}
+
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 850px) {
+
+    .register-page {
+        grid-template-columns: 1fr;
+    }
+
+
+    .register-intro {
+        min-height: 350px;
+
+        padding: 45px 25px;
+
+        text-align: center;
+    }
+
+
+    .intro-content {
+        max-width: 600px;
+    }
+
+
+    .register-intro h1 {
+        font-size: 68px;
+    }
+
+
+    .intro-text {
+        margin: auto;
+    }
+
+
+    .cute-tags {
+        justify-content: center;
+    }
+
+
+    .register-card-wrapper {
+        padding: 35px 20px 50px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 480px) {
+
+    .register-intro {
+        min-height: 330px;
+
+        padding: 35px 20px;
+    }
+
+
+    .mini-title {
+        font-size: 9px;
+
+        letter-spacing: 3px;
+    }
+
+
+    .register-intro h1 {
+        font-size: 52px;
+    }
+
+
+    .intro-text {
+        font-size: 12px;
+
+        line-height: 1.7;
+    }
+
+
+    .cute-tags {
+        gap: 6px;
+
+        margin-top: 18px;
+    }
+
+
+    .cute-tags span {
+        padding: 7px 10px;
+
+        font-size: 9px;
+    }
+
+
+    .register-card-wrapper {
+        padding: 25px 15px 40px;
+    }
+
+
+    .register-card {
+        padding: 30px 22px;
+
+        border-radius: 24px;
+    }
+
+
+    .register-card h2 {
+        font-size: 29px;
+    }
+
+}

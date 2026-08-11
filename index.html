@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SoftPink 🎀</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="brand">
+        SoftPink 🎀
+    </div>
+
+
+   <nav class="main-nav">
+
+    <a href="index.html" class="active">
+        Home
+    </a>
+
+    <a href="pages/discover.html">
+        Discover ✨
+    </a>
+
+    <a href="pages/profile.html">
+        Profile
+    </a>
+
+    <a href="#" id="logoutBtn">
+        Logout
+    </a>
+
+</nav>
+
+</header>
+
+
+
+<!-- ================= WELCOME ================= -->
+
+<section class="welcome-section">
+
+    <p class="small-heading">
+        YOUR SOFT SPACE ✨
+    </p>
+
+    <h1 id="welcomeText">
+        Hey girlie! 💗
+    </h1>
+
+    <p>
+        Share your thoughts, little wins
+        and everyday moments.
+    </p>
+
+</section>
+
+
+
+<!-- ================= CREATE POST ================= -->
+
+<section class="create-post-card">
+
+    <h2>
+        What's on your mind? 🎀
+    </h2>
+
+
+    <textarea
+        id="postContent"
+        placeholder="Tell your girlies something cute..."
+        maxlength="1000"></textarea>
+
+
+    <div class="post-actions">
+
+        <span>
+            ✨ Share your moment
+        </span>
+
+
+        <button
+            type="button"
+            id="postBtn"
+            class="pink-btn">
+
+            Post 💗
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FEED ================= -->
+
+<section class="feed-section">
+
+    <div class="feed-title">
+
+        <h2>
+            For You ✨
+        </h2>
+
+        <span>
+            fresh from the girlies
+        </span>
+
+    </div>
+
+
+    <div id="postsContainer">
+
+        <p class="loading">
+            Loading your feed... 🎀
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= DISCOVER GIRLIES ================= -->
+
+<section
+    class="home-discover"
+    id="discoverGirlies">
+
+    <div class="home-discover-heading">
+
+        <div>
+
+            <p class="small-heading">
+                FIND YOUR PEOPLE ✨
+            </p>
+
+            <h2>
+                Discover Girlies 🎀
+            </h2>
+
+            <p>
+                Find new people and spread some love. 💗
+            </p>
+
+        </div>
+
+        <span>
+            good vibes only ✨
+        </span>
+
+    </div>
+
+
+    <!-- SEARCH -->
+
+    <div class="home-search">
+
+        <span>
+            🔍
+        </span>
+
+        <input
+            type="text"
+            id="homeUserSearch"
+            placeholder="Search girlies by name or username..."
+            autocomplete="off">
+
+    </div>
+
+
+    <!-- USERS -->
+
+    <div
+        id="homeUsersContainer"
+        class="home-users-grid">
+
+        <p class="loading">
+            Finding your girlies... 🎀
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+        Made with 💗 for the girlies
+    </p>
+
+    <p>
+        © 2026 SoftPink
+    </p>
+
+</footer>
+
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="js/home.js"></script>
+
+</body>
+
+</html>
